@@ -60,5 +60,5 @@ if age >= 13:
     print("Es mayor que 13")
 elif age >= 18:
     print("Es mayor que 18")
-# Se ejecutara el es mayor que 13, y no se ejecutara el es mayor que 18, ya que apenas se cumple la primera condicion se cierra el programa
+# Se ejecutara el es mayor que 13, y no se ejecutara el es mayor que 18, ya que apenas se cumple la primera condicion se cierra el bloque del if
 ```
