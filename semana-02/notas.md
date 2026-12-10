@@ -11,8 +11,29 @@ while i < 3:
 ```
 
 For: otro tipo de bucle, que tiene otros usos como iterar sobre una lista, etc.
+```python
+for i in [0, 1, 2]:
+    print(i)
+# Imprime
+# 0
+# 1
+# 2
+```
 Lista: una lista de cosas, como en el mundo real, pero en python
+```python
+lista = ["Hola", 1, True, None, "Puedes guardar lo que quieras en una lista"]
+```
 Range: es una funcion de python que te devuelve un rango, necesita un argumento como minimo que es el nummero al que va a llegar, pero es excluyente, es decir, llega hasta el ultimo numero - 1
+```python
+# Se suele combinar con un bucle for para repetir algo n cantidad de veces
+for i in range(3):
+    print(i + 1, "Hola", sep=", ")
+```
 Len: te dira la longitud de una lista y varias cosas mas
 Diccionarios: son un tipo de dato donde a llave (key) se le asigna un valor (value), en resumen, un diccionario es una collecion de key, value, pairs, te permite asociar algo, con otra cosa
+```python
+diccionario = {"clave": "valor"}
+print(diccionario["clave"])
+# Imprime "valor"
+```
 None: representa la ausencia de un valor
