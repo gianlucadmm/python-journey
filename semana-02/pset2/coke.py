@@ -9,6 +9,6 @@ while amount_inserted < coke_price:
         continue
     amount_inserted += inserted_coin
     amount_due -= inserted_coin
-    if amount_inserted >= coke_price:
-        change_owed = amount_inserted - coke_price
-        print(f"Change Owed : {change_owed}")
+
+change_owed = amount_inserted - coke_price
+print(f"Change Owed : {change_owed}")
