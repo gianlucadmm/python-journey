@@ -11,4 +11,4 @@ while amount_inserted < coke_price:
     amount_due -= inserted_coin
 
 change_owed = amount_inserted - coke_price
-print(f"Change Owed : {change_owed}")
+print(f"Change Owed: {change_owed}")
