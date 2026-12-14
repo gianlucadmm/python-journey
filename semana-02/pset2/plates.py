@@ -7,7 +7,7 @@ def main():
 
 
 def is_valid(s):
-    if two_letters(s) and plate_len(s) and plate_numbers(s) and non_alphanumeric(s):
+    if two_letters(s) and plate_len(s) and plate_numbers(s) and alphanumeric(s):
         return True
     else:
         return False
@@ -38,7 +38,7 @@ def plate_numbers(s):
         return True
 
 
-def non_alphanumeric(s):
+def alphanumeric(s):
     if s.isalnum():
         return True
     else:
