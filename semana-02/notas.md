@@ -37,3 +37,9 @@ print(diccionario["clave"])
 # Imprime "valor"
 ```
 None: representa la ausencia de un valor
+.pop(): Elimina el ultimo valor de una lista
+Excepcion: es un error que ocurre al ejecutar. Si no la capturas, el programa se detiene.
+try: Trata de ejecutar un bloque de codigo, si no hay excepciones, se ejecuta con normalidad
+except: Si no se ejecuta el bloque de codigo del try, y especificas la excepcion, se ejecuta este bloque
+else: se ejecuta si no hubo error
+Si capturas todo, escondes errores reales, por eso es bueno especificar el tipo de error
